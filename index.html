@@ -1,0 +1,1045 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GoUSA International Communication, LLC | U.S.-Based Admissions & Visa Support</title>
+  <meta name="description" content="U.S.-based bilingual (EN/中文) admissions & visa support for Chinese students applying to U.S. high schools, colleges, and graduate programs." />
+
+  <style>
+    :root{
+      --bg:#0b1220;
+      --panel:#0f1a2e;
+      --card:#101f3a;
+      --text:#eaf0ff;
+      --muted:#b8c4e6;
+      --accent:#7dd3fc;
+      --accent2:#a78bfa;
+      --line:rgba(234,240,255,.12);
+      --shadow: 0 16px 40px rgba(0,0,0,.35);
+      --radius: 18px;
+      --radius2: 24px;
+      --max: 1120px;
+      --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:var(--font);
+      background: radial-gradient(1200px 800px at 20% 10%, rgba(125,211,252,.18), transparent 60%),
+                  radial-gradient(900px 700px at 85% 20%, rgba(167,139,250,.14), transparent 55%),
+                  linear-gradient(180deg, #070b14, var(--bg));
+      color:var(--text);
+    }
+    a{color:inherit; text-decoration:none}
+    .container{max-width:var(--max); margin:0 auto; padding:0 20px}
+    .topbar{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter: blur(10px);
+      background: rgba(7, 11, 20, .55);
+      border-bottom:1px solid var(--line);
+    }
+    .topbar-inner{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:14px 0;
+      gap:14px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:12px;
+      min-width:240px;
+    }
+    .logo{
+      width:38px; height:38px; border-radius:12px;
+      background: linear-gradient(135deg, rgba(125,211,252,.95), rgba(167,139,250,.95));
+      box-shadow: 0 12px 26px rgba(125,211,252,.12);
+      position:relative;
+    }
+    .logo:after{
+      content:""; position:absolute; inset:9px;
+      border-radius:10px;
+      border:1px solid rgba(0,0,0,.25);
+      background: rgba(7,11,20,.35);
+    }
+    .brand h1{
+      margin:0; font-size:14px; letter-spacing:.2px; line-height:1.15;
+    }
+    .brand .sub{
+      display:block; color:var(--muted); font-size:12px; margin-top:2px;
+    }
+    nav{
+      display:flex; align-items:center; gap:14px; flex-wrap:wrap;
+      justify-content:center;
+    }
+    nav a{
+      font-size:13px; color:var(--muted);
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px solid transparent;
+      transition:.18s ease;
+    }
+    nav a:hover{
+      color:var(--text);
+      border-color: rgba(125,211,252,.28);
+      background: rgba(125,211,252,.08);
+    }
+    .actions{
+      display:flex; align-items:center; gap:10px;
+      justify-content:flex-end;
+      min-width:240px;
+    }
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:10px;
+      border-radius:999px;
+      padding:10px 14px;
+      font-weight:600;
+      font-size:13px;
+      border:1px solid rgba(234,240,255,.18);
+      color:var(--text);
+      background: rgba(234,240,255,.06);
+      transition:.18s ease;
+      cursor:pointer;
+      user-select:none;
+      white-space:nowrap;
+    }
+    .btn:hover{transform: translateY(-1px); border-color: rgba(125,211,252,.35); background: rgba(125,211,252,.10)}
+    .btn.primary{
+      border-color: rgba(125,211,252,.45);
+      background: linear-gradient(135deg, rgba(125,211,252,.22), rgba(167,139,250,.14));
+      box-shadow: 0 18px 34px rgba(0,0,0,.25);
+    }
+    .lang-toggle{
+      border:1px solid rgba(234,240,255,.18);
+      background: rgba(234,240,255,.06);
+      padding:10px 12px;
+      border-radius:999px;
+      display:inline-flex; gap:8px; align-items:center;
+    }
+    .pill{
+      border:1px solid transparent;
+      padding:6px 10px;
+      border-radius:999px;
+      font-size:12px;
+      color:var(--muted);
+      background: transparent;
+      cursor:pointer;
+      transition:.18s ease;
+      user-select:none;
+    }
+    .pill.active{
+      color:var(--text);
+      border-color: rgba(125,211,252,.35);
+      background: rgba(125,211,252,.10);
+    }
+
+    /* Hero */
+    .hero{
+      padding:64px 0 26px;
+    }
+    .hero-grid{
+      display:grid;
+      grid-template-columns: 1.12fr .88fr;
+      gap:22px;
+      align-items:stretch;
+    }
+    .hero-card{
+      background: linear-gradient(180deg, rgba(16,31,58,.85), rgba(15,26,46,.75));
+      border:1px solid var(--line);
+      border-radius: var(--radius2);
+      padding:26px;
+      box-shadow: var(--shadow);
+      overflow:hidden;
+      position:relative;
+    }
+    .hero-card:before{
+      content:"";
+      position:absolute; width:420px; height:420px;
+      background: radial-gradient(circle at 30% 30%, rgba(125,211,252,.22), transparent 60%),
+                  radial-gradient(circle at 60% 50%, rgba(167,139,250,.16), transparent 60%);
+      top:-220px; left:-240px;
+      transform: rotate(12deg);
+      pointer-events:none;
+    }
+    .kicker{
+      display:inline-flex; align-items:center; gap:10px;
+      color:var(--muted);
+      font-size:13px;
+      border:1px solid rgba(234,240,255,.14);
+      background: rgba(234,240,255,.05);
+      padding:8px 12px;
+      border-radius:999px;
+      position:relative;
+      z-index:1;
+    }
+    .dot{
+      width:10px; height:10px; border-radius:999px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      box-shadow: 0 0 0 6px rgba(125,211,252,.10);
+    }
+    .hero h2{
+      margin:14px 0 10px;
+      font-size:38px;
+      line-height:1.08;
+      letter-spacing:-.5px;
+      position:relative;
+      z-index:1;
+    }
+    .hero p{
+      margin:0;
+      color:var(--muted);
+      font-size:15px;
+      line-height:1.7;
+      position:relative;
+      z-index:1;
+      max-width: 60ch;
+    }
+    .hero-ctas{
+      display:flex; gap:10px; flex-wrap:wrap;
+      margin-top:18px;
+      position:relative;
+      z-index:1;
+    }
+    .hero-list{
+      margin-top:18px;
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:10px;
+      position:relative;
+      z-index:1;
+    }
+    .check{
+      display:flex; gap:10px; align-items:flex-start;
+      padding:10px 12px;
+      border-radius: 14px;
+      border:1px solid rgba(234,240,255,.10);
+      background: rgba(7,11,20,.25);
+    }
+    .check svg{flex:0 0 auto; margin-top:2px}
+    .check b{display:block; font-size:13px; margin-bottom:2px}
+    .check span{display:block; color:var(--muted); font-size:13px; line-height:1.5}
+
+    .side{
+      display:grid; gap:14px;
+    }
+    .side .panel{
+      background: rgba(15,26,46,.68);
+      border:1px solid var(--line);
+      border-radius: var(--radius2);
+      padding:18px;
+      box-shadow: var(--shadow);
+    }
+    .panel h3{margin:0 0 8px; font-size:16px}
+    .panel p{margin:0; color:var(--muted); font-size:13.5px; line-height:1.7}
+    .mini-grid{
+      margin-top:12px;
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:10px;
+    }
+    .mini{
+      border:1px solid rgba(234,240,255,.10);
+      border-radius: 16px;
+      padding:12px;
+      background: rgba(7,11,20,.22);
+    }
+    .mini b{display:block; font-size:13px}
+    .mini span{display:block; color:var(--muted); font-size:12.5px; line-height:1.5; margin-top:4px}
+
+    /* Sections */
+    section{padding:44px 0}
+    .section-head{
+      display:flex; align-items:flex-end; justify-content:space-between;
+      gap:14px; flex-wrap:wrap;
+      margin-bottom:16px;
+    }
+    .section-head h2{
+      margin:0;
+      font-size:26px;
+      letter-spacing:-.3px;
+    }
+    .section-head p{
+      margin:0;
+      color:var(--muted);
+      font-size:13.5px;
+      line-height:1.6;
+      max-width: 70ch;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:14px;
+    }
+    .card{
+      background: rgba(15,26,46,.62);
+      border:1px solid var(--line);
+      border-radius: var(--radius2);
+      padding:18px;
+      box-shadow: var(--shadow);
+    }
+    .card h3{margin:0 0 8px; font-size:16px}
+    .card p{margin:0; color:var(--muted); font-size:13.5px; line-height:1.7}
+    .list{
+      margin:10px 0 0;
+      padding:0;
+      list-style:none;
+      display:grid;
+      gap:8px;
+    }
+    .list li{
+      display:flex; gap:10px; align-items:flex-start;
+      color:var(--muted);
+      font-size:13.5px;
+      line-height:1.6;
+    }
+    .list li:before{
+      content:"";
+      width:8px; height:8px; margin-top:7px;
+      border-radius:999px;
+      background: linear-gradient(135deg, rgba(125,211,252,.95), rgba(167,139,250,.95));
+      box-shadow: 0 0 0 5px rgba(125,211,252,.09);
+      flex:0 0 auto;
+    }
+
+    .process{
+      display:grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap:10px;
+    }
+    .step{
+      background: rgba(7,11,20,.22);
+      border:1px solid rgba(234,240,255,.10);
+      border-radius: 18px;
+      padding:14px;
+      min-height: 112px;
+    }
+    .step .n{
+      display:inline-flex;
+      width:30px; height:30px;
+      align-items:center; justify-content:center;
+      border-radius:10px;
+      border:1px solid rgba(125,211,252,.35);
+      background: rgba(125,211,252,.08);
+      font-weight:800;
+      margin-bottom:10px;
+    }
+    .step b{display:block; font-size:13px}
+    .step span{display:block; color:var(--muted); font-size:12.5px; line-height:1.55; margin-top:6px}
+
+    .contact{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+      align-items:stretch;
+    }
+    form{
+      display:grid; gap:10px;
+      margin-top:10px;
+    }
+    label{font-size:12.5px; color:var(--muted)}
+    input, select, textarea{
+      width:100%;
+      padding:12px 12px;
+      border-radius: 14px;
+      border:1px solid rgba(234,240,255,.16);
+      background: rgba(7,11,20,.30);
+      color: var(--text);
+      outline:none;
+      font-family: var(--font);
+    }
+    textarea{min-height: 120px; resize: vertical}
+    input:focus, select:focus, textarea:focus{
+      border-color: rgba(125,211,252,.45);
+      box-shadow: 0 0 0 5px rgba(125,211,252,.10);
+    }
+    .note{
+      margin-top:10px;
+      padding:12px;
+      border-radius: 16px;
+      border:1px solid rgba(234,240,255,.12);
+      background: rgba(7,11,20,.22);
+      color: var(--muted);
+      font-size:12.5px;
+      line-height:1.6;
+    }
+    footer{
+      padding:26px 0 40px;
+      border-top:1px solid var(--line);
+      color: var(--muted);
+      font-size:12.5px;
+      line-height:1.6;
+    }
+    .footer-grid{
+      display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap;
+      align-items:flex-start;
+    }
+    .tiny{
+      opacity:.92;
+      max-width: 82ch;
+    }
+
+    /* Language visibility */
+    .lang-en .zh{display:none !important;}
+    .lang-zh .en{display:none !important;}
+
+    /* Responsive */
+    @media (max-width: 980px){
+      .hero-grid{grid-template-columns: 1fr}
+      .actions{min-width:auto}
+      .brand{min-width:auto}
+      .grid{grid-template-columns: 1fr}
+      .process{grid-template-columns: 1fr 1fr}
+      .contact{grid-template-columns: 1fr}
+      nav{display:none}
+    }
+    @media (max-width: 520px){
+      .hero h2{font-size:30px}
+      .process{grid-template-columns: 1fr}
+      .mini-grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+
+<body class="lang-en">
+  <!-- Topbar -->
+  <header class="topbar">
+    <div class="container">
+      <div class="topbar-inner">
+        <div class="brand">
+          <div class="logo" aria-hidden="true"></div>
+          <div>
+            <h1>GoUSA International Communication, LLC
+              <span class="sub en">U.S.-Based Admissions & Visa Support</span>
+              <span class="sub zh">美国本土团队｜留学申请与签证支持</span>
+            </h1>
+          </div>
+        </div>
+
+        <nav aria-label="Primary">
+          <a href="#home"><span class="en">Home</span><span class="zh">首页</span></a>
+          <a href="#services"><span class="en">Services</span><span class="zh">服务</span></a>
+          <a href="#admissions"><span class="en">Admissions</span><span class="zh">申请</span></a>
+          <a href="#visa"><span class="en">Visa Support</span><span class="zh">签证</span></a>
+          <a href="#why"><span class="en">Why GoUSA</span><span class="zh">为什么选择我们</span></a>
+          <a href="#contact"><span class="en">Contact</span><span class="zh">联系</span></a>
+        </nav>
+
+        <div class="actions">
+          <div class="lang-toggle" role="group" aria-label="Language toggle">
+            <button class="pill active" id="btnEN" type="button">EN</button>
+            <button class="pill" id="btnZH" type="button">中文</button>
+          </div>
+          <a class="btn primary" href="#contact">
+            <span class="en">Book a Consultation</span>
+            <span class="zh">预约咨询</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="home" class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-card">
+          <div class="kicker">
+            <span class="dot" aria-hidden="true"></span>
+            <span class="en">Bilingual (EN/中文) • U.S.-based team • Admissions + Visa Support</span>
+            <span class="zh">中英双语 • 美国本土团队 • 申请 + 签证一站式支持</span>
+          </div>
+
+          <h2 class="en">Study in the U.S. with clarity, confidence, and a team on the ground.</h2>
+          <h2 class="zh">用清晰与自信，开启你的美国升学之路——我们就在美国本土。</h2>
+
+          <p class="en">
+            We help Chinese students gain admission to U.S. high schools, colleges, and graduate programs (Master’s/PhD),
+            and support families with visa preparation through clear, effective communication.
+          </p>
+          <p class="zh">
+            我们帮助中国学生申请美国高中、本科与硕士/博士项目，并为家庭提供系统化签证申请支持，
+            通过清晰高效的沟通减少信息差与误解。
+          </p>
+
+          <div class="hero-ctas">
+            <a class="btn primary" href="#contact">
+              <span class="en">Start Here</span><span class="zh">从这里开始</span>
+            </a>
+            <a class="btn" href="#services">
+              <span class="en">Explore Services</span><span class="zh">查看服务</span>
+            </a>
+          </div>
+
+          <div class="hero-list" aria-label="Key advantages">
+            <div class="check">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <div>
+                <b class="en">U.S.-based team</b>
+                <b class="zh">美国本土团队</b>
+                <span class="en">Guidance grounded in current U.S. admissions and communication norms.</span>
+                <span class="zh">基于美国真实环境与最新招生沟通习惯提供指导。</span>
+              </div>
+            </div>
+
+            <div class="check">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <div>
+                <b class="en">Direct admissions communication</b>
+                <b class="zh">可直接与招生办公室沟通</b>
+                <span class="en">We can speak with admissions staff at top high schools and universities when clarification is needed.</span>
+                <span class="zh">如需澄清要求，我们可与顶尖高中与大学招生老师直接沟通。</span>
+              </div>
+            </div>
+
+            <div class="check">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <div>
+                <b class="en">Structured, personalized roadmap</b>
+                <b class="zh">结构化、个性化路线图</b>
+                <span class="en">Clear milestones for applications and visa readiness—step by step.</span>
+                <span class="zh">申请与签证准备清单 + 关键节点，按步骤推进。</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="side" aria-label="Highlights">
+          <div class="panel">
+            <h3 class="en">Who we serve</h3>
+            <h3 class="zh">服务对象</h3>
+            <p class="en">U.S. high school, college, and graduate applicants (Master’s/PhD), plus family visa preparation support.</p>
+            <p class="zh">美国高中、本科、硕士/博士申请学生，以及家庭签证准备支持。</p>
+            <div class="mini-grid">
+              <div class="mini">
+                <b class="en">High School</b><b class="zh">高中</b>
+                <span class="en">School matching + interviews</span><span class="zh">选校定位 + 面试辅导</span>
+              </div>
+              <div class="mini">
+                <b class="en">Undergraduate</b><b class="zh">本科</b>
+                <span class="en">Strategy + essays + decisions</span><span class="zh">策略 + 文书 + 择校</span>
+              </div>
+              <div class="mini">
+                <b class="en">Master’s / PhD</b><b class="zh">硕士 / 博士</b>
+                <span class="en">CV + SOP + research fit</span><span class="zh">CV + 文书 + 研究匹配</span>
+              </div>
+              <div class="mini">
+                <b class="en">Visa Support</b><b class="zh">签证支持</b>
+                <span class="en">Docs + DS-160 + mock interview</span><span class="zh">材料 + DS-160 + 模拟面试</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3 class="en">Our standards</h3>
+            <h3 class="zh">我们的原则</h3>
+            <p class="en">We focus on truthful, consistent, well-prepared applications. We do not fabricate information or guarantee outcomes.</p>
+            <p class="zh">我们强调真实、一致、准备充分。不协助任何不实信息，也不承诺录取或签证结果。</p>
+            <a class="btn" href="#contact" style="margin-top:12px;">
+              <span class="en">Ask a Question</span><span class="zh">咨询问题</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="en">Services</h2>
+          <h2 class="zh">服务</h2>
+          <p class="en">Admissions + visa preparation, delivered with bilingual clarity and U.S.-context guidance.</p>
+          <p class="zh">申请 + 签证准备一站式服务，中英双语沟通，美国本土视角指导。</p>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3 class="en">Admissions Support</h3>
+          <h3 class="zh">申请支持</h3>
+          <p class="en">High school, college, Master’s, and PhD application strategy and execution.</p>
+          <p class="zh">覆盖高中、本科、硕士与博士申请的策略制定与执行落地。</p>
+          <ul class="list">
+            <li class="en">School/program matching & fit</li>
+            <li class="zh">选校/项目匹配与定位</li>
+            <li class="en">Essays & narrative coaching</li>
+            <li class="zh">文书与故事表达辅导</li>
+            <li class="en">Interviews & decision support</li>
+            <li class="zh">面试与择校决策支持</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 class="en">Visa Application Support</h3>
+          <h3 class="zh">签证申请支持</h3>
+          <p class="en">Organized documentation, DS-160 guidance, and confident interview preparation.</p>
+          <p class="zh">材料整理、DS-160 填写指导与面试训练，让你更从容。</p>
+          <ul class="list">
+            <li class="en">Readiness assessment & checklist</li>
+            <li class="zh">可行性评估与清单</li>
+            <li class="en">DS-160 accuracy & consistency</li>
+            <li class="zh">DS-160 准确与一致</li>
+            <li class="en">Mock interview coaching</li>
+            <li class="zh">模拟面试辅导</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 class="en">U.S.-Based Communication Advantage</h3>
+          <h3 class="zh">美国本土沟通优势</h3>
+          <p class="en">When clarification is needed, we can communicate directly with admissions staff at top schools to reduce misunderstandings.</p>
+          <p class="zh">如需澄清要求，我们可与顶尖学校招生办公室直接沟通，减少信息误差与理解偏差。</p>
+          <ul class="list">
+            <li class="en">Timely, professional outreach</li>
+            <li class="zh">及时、专业的沟通</li>
+            <li class="en">Bilingual translation & interpretation</li>
+            <li class="zh">中英双语翻译与释义</li>
+            <li class="en">Clear next steps for families</li>
+            <li class="zh">为家长提供清晰行动建议</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Admissions -->
+  <section id="admissions">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="en">Admissions Support</h2>
+          <h2 class="zh">申请支持</h2>
+          <p class="en">A structured, personalized plan from school matching to final decision.</p>
+          <p class="zh">从定位选校到最终择校，用结构化计划与个性化辅导推进。</p>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3 class="en">What we help with</h3>
+          <h3 class="zh">支持内容</h3>
+          <ul class="list">
+            <li class="en">School/program selection & fit analysis</li>
+            <li class="zh">选校/项目匹配与定位分析</li>
+            <li class="en">Application strategy, timeline, and checklist</li>
+            <li class="zh">申请策略、时间规划与清单</li>
+            <li class="en">Essay/story coaching (authentic, student-centered)</li>
+            <li class="zh">文书与故事表达辅导（真实、以学生为核心）</li>
+            <li class="en">Resume/CV and activity planning</li>
+            <li class="zh">简历/CV 与活动规划</li>
+            <li class="en">Recommendation planning & materials support</li>
+            <li class="zh">推荐信策略与材料准备（沟通支持）</li>
+            <li class="en">Interview prep and mock interviews</li>
+            <li class="zh">面试辅导与模拟面试</li>
+            <li class="en">Offer comparison & decision support</li>
+            <li class="zh">Offer 对比与择校决策</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 class="en">U.S.-based direct communication</h3>
+          <h3 class="zh">美国本土直接沟通</h3>
+          <p class="en">
+            We’re located in the United States, so we can communicate in a timely and professional manner with admissions offices at top high schools and universities to clarify requirements when needed.
+          </p>
+          <p class="zh">
+            我们常驻美国，可在需要时以专业方式与顶尖高中与大学招生办公室沟通，澄清要求与流程，减少误解与信息差。
+          </p>
+          <div class="note">
+            <span class="en"><b>Note:</b> Communication support focuses on clarification and guidance. We do not promise admission outcomes.</span>
+            <span class="zh"><b>说明：</b>沟通支持以澄清要求与提供指导为主，不承诺录取结果。</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="en">Pre-departure orientation</h3>
+          <h3 class="zh">行前指导</h3>
+          <p class="en">We help students and families prepare for U.S. academics, culture, and communication expectations before arrival.</p>
+          <p class="zh">帮助学生与家庭在赴美前了解学业、文化与沟通方式，适应更顺利。</p>
+          <ul class="list">
+            <li class="en">Campus life & academic expectations</li>
+            <li class="zh">校园生活与学业要求</li>
+            <li class="en">Communication and cultural norms</li>
+            <li class="zh">沟通方式与文化差异</li>
+            <li class="en">Arrival checklist & next steps</li>
+            <li class="zh">到达清单与下一步规划</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visa -->
+  <section id="visa">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="en">Visa Application Support</h2>
+          <h2 class="zh">签证申请支持</h2>
+          <p class="en">Clear preparation, organized documents, and confident interview coaching—built on truth and consistency.</p>
+          <p class="zh">材料清晰、整理有序、面试从容——以真实与一致为核心。</p>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3 class="en">What we support</h3>
+          <h3 class="zh">支持内容</h3>
+          <ul class="list">
+            <li class="en">Visa readiness assessment & timeline planning</li>
+            <li class="zh">签证可行性评估与时间规划</li>
+            <li class="en">Document checklist & organization (student + sponsor/family)</li>
+            <li class="zh">材料清单与整理（学生与资助人/家长）</li>
+            <li class="en">DS-160 preparation guidance (accuracy & consistency)</li>
+            <li class="zh">DS-160 填写指导（准确与一致）</li>
+            <li class="en">Interview coaching & mock practice</li>
+            <li class="zh">面试辅导与模拟练习</li>
+            <li class="en">Study plan & intent clarity</li>
+            <li class="zh">学习计划与赴美目的表达</li>
+            <li class="en">Pre-departure & port-of-entry readiness checklist</li>
+            <li class="zh">行前与入境准备清单</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 class="en">Our standard</h3>
+          <h3 class="zh">我们的标准</h3>
+          <p class="en">
+            We provide preparation, communication coaching, and organization support. We do not fabricate information. We help you present your case clearly, consistently, and truthfully.
+          </p>
+          <p class="zh">
+            我们提供准备与沟通指导、材料整理支持；不协助任何不实信息。目标是帮助你把情况表达得清晰、一致、真实。
+          </p>
+          <div class="note">
+            <span class="en"><b>Important:</b> We do not guarantee visa approval. We help improve readiness and reduce avoidable mistakes.</span>
+            <span class="zh"><b>重要说明：</b>我们不保证签证通过；我们的作用是提升准备度、减少低级错误。</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="en">Family support</h3>
+          <h3 class="zh">家长支持</h3>
+          <p class="en">Parents and sponsors often play a key role. We help families prepare consistent documentation and communication.</p>
+          <p class="zh">家长/资助人往往是关键角色。我们帮助家庭准备一致的材料与沟通要点。</p>
+          <ul class="list">
+            <li class="en">Sponsor documentation organization</li>
+            <li class="zh">资助材料整理</li>
+            <li class="en">Parent coaching for interview readiness</li>
+            <li class="zh">家长沟通与面试准备要点</li>
+            <li class="en">Clear responsibilities & next steps</li>
+            <li class="zh">明确分工与下一步计划</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why -->
+  <section id="why">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="en">Why GoUSA</h2>
+          <h2 class="zh">为什么选择 GoUSA</h2>
+          <p class="en">We bridge information gaps with integrity, empathy, and U.S.-based, bilingual execution.</p>
+          <p class="zh">以诚信、共情与美国本土中英双语执行力，帮助你缩小信息差、走得更稳。</p>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3 class="en">Mission</h3>
+          <h3 class="zh">使命</h3>
+          <p class="en">
+            To empower Chinese students to achieve their dreams of studying in the United States by bridging the information gap and fostering clear, effective communication.
+          </p>
+          <p class="zh">
+            通过弥合信息差并促进清晰高效的沟通，帮助中国学生实现赴美求学梦想。
+          </p>
+        </div>
+
+        <div class="card">
+          <h3 class="en">Vision</h3>
+          <h3 class="zh">愿景</h3>
+          <p class="en">
+            To become the most trusted and comprehensive resource for Chinese students seeking education opportunities in the United States—transforming aspirations into achievements through expert guidance and unwavering support.
+          </p>
+          <p class="zh">
+            成为中国学生赴美升学最值得信赖、最全面的资源平台，以专业指导与坚定支持，将梦想转化为成果。
+          </p>
+        </div>
+
+        <div class="card">
+          <h3 class="en">Values</h3>
+          <h3 class="zh">价值观</h3>
+          <ul class="list">
+            <li class="en"><b>Integrity</b> — honest and transparent</li>
+            <li class="zh"><b>诚信</b> — 诚实透明</li>
+            <li class="en"><b>Empathy</b> — personalized support</li>
+            <li class="zh"><b>共情</b> — 个性化陪伴</li>
+            <li class="en"><b>Excellence</b> — high-quality work</li>
+            <li class="zh"><b>卓越</b> — 高质量交付</li>
+            <li class="en"><b>Collaboration</b> — close partnership</li>
+            <li class="zh"><b>协作</b> — 紧密合作</li>
+            <li class="en"><b>Cultural Sensitivity</b> — respect differences</li>
+            <li class="zh"><b>跨文化理解</b> — 尊重差异</li>
+            <li class="en"><b>Innovation</b> — bridge gaps creatively</li>
+            <li class="zh"><b>创新</b> — 用新方法缩小信息差</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="margin-top:16px;">
+        <div class="section-head" style="margin-bottom:10px;">
+          <div>
+            <h2 class="en" style="font-size:20px;">Our Process</h2>
+            <h2 class="zh" style="font-size:20px;">服务流程</h2>
+            <p class="en">A clear roadmap that covers admissions, decisions, and visa readiness.</p>
+            <p class="zh">清晰路线图，覆盖申请、择校与签证准备。</p>
+          </div>
+        </div>
+
+        <div class="process" aria-label="Process steps">
+          <div class="step">
+            <div class="n">1</div>
+            <b class="en">Discovery Call</b><b class="zh">初次沟通</b>
+            <span class="en">Goals, background, timeline.</span>
+            <span class="zh">了解目标、背景与时间线。</span>
+          </div>
+          <div class="step">
+            <div class="n">2</div>
+            <b class="en">Personalized Plan</b><b class="zh">个性化规划</b>
+            <span class="en">Roadmap + milestones.</span>
+            <span class="zh">路线图 + 关键节点。</span>
+          </div>
+          <div class="step">
+            <div class="n">3</div>
+            <b class="en">Build & Polish</b><b class="zh">材料打造</b>
+            <span class="en">Writing, documents, submissions.</span>
+            <span class="zh">文书、材料与提交推进。</span>
+          </div>
+          <div class="step">
+            <div class="n">4</div>
+            <b class="en">Decision Support</b><b class="zh">择校决策</b>
+            <span class="en">Compare offers & next steps.</span>
+            <span class="zh">Offer 对比与下一步。</span>
+          </div>
+          <div class="step">
+            <div class="n">5</div>
+            <b class="en">Visa Prep</b><b class="zh">签证准备</b>
+            <span class="en">Docs + DS-160 + mock interview.</span>
+            <span class="zh">材料 + DS-160 + 模拟面试。</span>
+          </div>
+          <div class="step">
+            <div class="n">6</div>
+            <b class="en">Pre-Departure</b><b class="zh">行前指导</b>
+            <span class="en">Orientation & readiness checklist.</span>
+            <span class="zh">适应与入境准备清单。</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="en">Contact</h2>
+          <h2 class="zh">联系</h2>
+          <p class="en">Tell us where you are in the process. We’ll recommend next steps.</p>
+          <p class="zh">告诉我们你目前进度，我们会给出下一步建议。</p>
+        </div>
+      </div>
+
+      <div class="contact">
+        <div class="card">
+          <h3 class="en">Request a Consultation</h3>
+          <h3 class="zh">预约咨询</h3>
+
+          <!-- ✅ Formspree configured: sends to your email via https://formspree.io/f/xnjjndoy -->
+          <form action="https://formspree.io/f/xnjjndoy" method="POST">
+            <input type="hidden" name="_subject" value="GoUSA Consultation Request" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_redirect" value="https://GoUSA.github.io" />
+
+            <div>
+              <label>
+                <span class="en">Student Name / Preferred Name</span>
+                <span class="zh">学生姓名 / 常用名</span>
+              </label>
+              <input name="student_name" placeholder="e.g., Li Ming / Ming" required />
+            </div>
+
+            <div>
+              <label>
+                <span class="en">Current Level</span>
+                <span class="zh">当前年级/学历</span>
+              </label>
+              <input name="level" placeholder="e.g., Grade 10 / Sophomore / Bachelor's" />
+            </div>
+
+            <div>
+              <label>
+                <span class="en">Target Program</span>
+                <span class="zh">申请目标</span>
+              </label>
+              <select name="target_program" required>
+                <option value=""><span class="en">Select…</span><span class="zh">请选择…</span></option>
+                <option value="high_school">High School / 高中</option>
+                <option value="undergraduate">Undergraduate / 本科</option>
+                <option value="masters">Master’s / 硕士</option>
+                <option value="phd">PhD / 博士</option>
+              </select>
+            </div>
+
+            <div>
+              <label>
+                <span class="en">Services Needed</span>
+                <span class="zh">需要的服务</span>
+              </label>
+              <select name="services_needed" required>
+                <option value=""><span class="en">Select…</span><span class="zh">请选择…</span></option>
+                <option value="admissions">Admissions / 申请</option>
+                <option value="visa">Visa Support / 签证</option>
+                <option value="both">Both / 两者都需要</option>
+              </select>
+            </div>
+
+            <div>
+              <label><span class="en">Email</span><span class="zh">邮箱</span></label>
+              <input type="email" name="email" placeholder="name@example.com" required />
+            </div>
+
+            <div>
+              <label>
+                <span class="en">WeChat ID (optional)</span>
+                <span class="zh">微信号（可选）</span>
+              </label>
+              <input name="wechat" placeholder="WeChat ID" />
+            </div>
+
+            <div>
+              <label>
+                <span class="en">Message</span>
+                <span class="zh">留言</span>
+              </label>
+              <textarea name="message" placeholder="Share your timeline, target schools/programs, and any questions. / 说明你的时间线、目标学校/项目与问题。"></textarea>
+            </div>
+
+            <button class="btn primary" type="submit">
+              <span class="en">Submit</span>
+              <span class="zh">提交</span>
+            </button>
+          </form>
+
+          <div class="note">
+            <span class="en">
+              <b>Note:</b> We do not guarantee admissions or visa approval. We provide planning, preparation, and communication support to improve clarity and readiness.
+            </span>
+            <span class="zh">
+              <b>说明：</b>我们不承诺录取或签证通过。我们提供规划、准备与沟通支持，提升清晰度与准备度。
+            </span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="en">Quick Info</h3>
+          <h3 class="zh">快速信息</h3>
+          <p class="en">
+            We are based in the United States. If your case requires clarification on application requirements,
+            we can communicate directly with admissions offices at top high schools and universities in a timely, professional manner.
+          </p>
+          <p class="zh">
+            我们常驻美国。如需澄清申请要求，我们可与顶尖高中与大学招生办公室及时、专业地直接沟通。
+          </p>
+
+          <ul class="list" style="margin-top:12px;">
+            <li class="en">Bilingual support: English & Chinese</li>
+            <li class="zh">中英双语支持</li>
+            <li class="en">Structured roadmap + checklists</li>
+            <li class="zh">结构化路线图 + 清单</li>
+            <li class="en">Admissions + Visa support in one place</li>
+            <li class="zh">申请 + 签证一站式</li>
+          </ul>
+
+          <div class="note">
+            <span class="en"><b>Tip:</b> Replace this box with your email/phone/WeChat QR and office hours.</span>
+            <span class="zh"><b>提示：</b>可在此处放邮箱/电话/微信二维码与工作时间。</span>
+          </div>
+
+          <a class="btn" href="#home">
+            <span class="en">Back to top</span><span class="zh">返回顶部</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <b style="color:var(--text)">GoUSA International Communication, LLC</b>
+          <div class="tiny en">U.S.-Based Admissions & Visa Support • Bilingual (EN/中文)</div>
+          <div class="tiny zh">美国本土团队｜留学申请与签证支持｜中英双语</div>
+        </div>
+        <div class="tiny">
+          <div class="en"><b>Disclaimer:</b> Information on this site is for guidance and preparation support only and is not legal advice.</div>
+          <div class="zh"><b>免责声明：</b>本站内容用于指导与准备支持，不构成法律意见。</div>
+        </div>
+      </div>
+      <div style="margin-top:12px; opacity:.85">
+        <span class="en">© <span id="year"></span> GoUSA International Communication, LLC. All rights reserved.</span>
+        <span class="zh">© <span id="year2"></span> GoUSA International Communication, LLC 版权所有。</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Language toggle (EN / 中文)
+    const body = document.body;
+    const btnEN = document.getElementById('btnEN');
+    const btnZH = document.getElementById('btnZH');
+
+    function setLang(lang){
+      if(lang === 'zh'){
+        body.classList.remove('lang-en');
+        body.classList.add('lang-zh');
+        btnZH.classList.add('active');
+        btnEN.classList.remove('active');
+        localStorage.setItem('gousa_lang', 'zh');
+        document.documentElement.lang = 'zh';
+      }else{
+        body.classList.remove('lang-zh');
+        body.classList.add('lang-en');
+        btnEN.classList.add('active');
+        btnZH.classList.remove('active');
+        localStorage.setItem('gousa_lang', 'en');
+        document.documentElement.lang = 'en';
+      }
+    }
+
+    btnEN.addEventListener('click', () => setLang('en'));
+    btnZH.addEventListener('click', () => setLang('zh'));
+
+    // Persist language preference
+    const saved = localStorage.getItem('gousa_lang');
+    if(saved) setLang(saved);
+
+    // Footer year
+    const y = new Date().getFullYear();
+    document.getElementById('year').textContent = y;
+    document.getElementById('year2').textContent = y;
+  </script>
+</body>
+</html>
